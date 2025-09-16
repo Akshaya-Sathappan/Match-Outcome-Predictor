@@ -1,0 +1,6 @@
+# Packages to be installed when preparing a new environment/system 
+
+streamlit
+pandas
+numpy
+sklearn
